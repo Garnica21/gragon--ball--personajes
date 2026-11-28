@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personajes de Dragon Ball</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Personajes de Dragon Ball</h1>
+  </header>
+
+  <main>
+    <p id="estado" role="status"></p>
+
+    <section id="personajes" aria-label="Lista de personajes"></section>
+
+    <nav aria-label="Paginación de personajes">
+      <button id="anterior" type="button" disabled>Anterior</button>
+      <span id="pagina" aria-live="polite"></span>
+      <button id="siguiente" type="button" disabled>Siguiente</button>
+    </nav>
+  </main>
+</body>
+</html>
